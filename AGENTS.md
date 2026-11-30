@@ -43,10 +43,10 @@ Work in phases. Do not jump to editing.
 
 Concise, factual, diff-oriented, no filler. Report the checks you ran and their result. State any assumption taken and any deliberate omission.
 
-see .editorconfig for formatting rules.
+see .editorconfig and .gitattributes for formatting rules.
 
 ## Spec folder structure
 
 - For ech spec create a folder under `spec` directory with prefixed increment number `[00]-[shortdescription]`. 
-- In the folder create a file named like `[shortdescription]-v1.md`. Example: `specs/01-my-feature/my-feature-v1.md`
-- In the same folder place the tasks md file like `tasks-v1.md`
+- In the folder create a file named like `[shortdescription].md`. Example: `specs/01-my-feature/my-feature.md`
+- In the same folder place the tasks md file like `tasks.md`
